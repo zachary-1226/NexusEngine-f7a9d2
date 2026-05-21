@@ -1,0 +1,6 @@
+id,username,email,role,bio,first_name,last_name
+100,bingobongo,bingobongo@example.com,user,,,
+101,capt_obvious,capt_obvious@example.com,admin,,,
+102,faust,faust@example.com,user,,,
+103,reviewer,reviewer@example.com,user,,,
+104,angry,angry@example.com,moderator,,,
